@@ -3,3 +3,40 @@
  IT317 G4 – Project Management | Group 5
 ## Project Overview
 
+BookEase is a proposed web-based bookkeeping management system designed to help small businesses track their daily income and expenses in one centralized platform. Currently in the project planning and execution stage under Section G6 for IT317 Project Management.
+
+The proposed system aims to address the difficulties small business owners face when relying on physical notebooks, scattered spreadsheets, or disconnected files, which often lead to disorganization, data-entry errors, and difficulty retrieving past transactions or supporting receipts.
+
+This repository serves as the central workspace for project planning, documentation, backlog management, and Agile collaboration as part of our IT317 Project Management course.
+
+## Project Objectives
+
+Complete user registration, login, profile management, and logout functions and verify the basic authentication flow by the end of Sprint 2.
+
+Build the income and expense transaction module with add, edit, delete, category, search, and filter functions tested with at least 20 sample transactions by the end of Sprint 3.
+
+Implement receipt uploading and basic customer and supplier records, allowing receipts to be linked directly to transactions by the end of Sprint 4.
+
+Complete the financial dashboard and basic reports showing total income, total expenses, and net income for a selected date range by the end of Sprint 5.
+
+Perform end-to-end system testing, validate user access and data integrity, resolve major defects, and demonstrate the complete transaction-to-report workflow by the end of Sprint 6.
+
+Complete all required project documentation and deliverables before the end of the semester.
+
+## Proposed System Features
+
+Account & Security
+-User registration, login, profile management, and logout
+-Input validation and basic user access control
+-Basic activity logging for important user actions
+
+Transaction & Record Management
+-Add, edit, and delete income and expense records
+-Transaction categorization, search, and filtering
+-Receipt uploading and linking to specific transactions
+-Basic customer and supplier record directories
+
+Analytics & Reporting
+-Central dashboard displaying total income, total expenses, and net income
+-Financial summaries, charts, and date-range transaction reports
+
