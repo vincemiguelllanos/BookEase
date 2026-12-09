@@ -26,6 +26,7 @@ Complete all required project documentation and deliverables before the end of t
 ## Proposed System Features
 
 Account & Security
+
 -User registration, login, profile management, and logout
 
 -Input validation and basic user access control
@@ -33,6 +34,7 @@ Account & Security
 -Basic activity logging for important user actions
 
 Transaction & Record Management
+
 -Add, edit, and delete income and expense records
 
 -Transaction categorization, search, and filtering
@@ -42,6 +44,7 @@ Transaction & Record Management
 -Basic customer and supplier record directories
 
 Analytics & Reporting
+
 -Central dashboard displaying total income, total expenses, and net income
 
 -Financial summaries, charts, and date-range transaction reports
@@ -50,5 +53,20 @@ Analytics & Reporting
 The team adopts the Agile methodology using the Scrum framework. The project plan is organized into six two-week sprints, with defined user stories, features, deliverables, and acceptance criteria.
 GitHub Projects serves as the team's platform for organizing the product backlog, planning sprints, assigning responsibilities, and monitoring project activities.
 
+## Product Backlog
 
+The product backlog is organized into core system modules and delivery workstreams across the six sprints.
 
+Category                                 Description
+
+Sprint 1 – Initiation & Design           Project Charter, Scope, Risk Identification, UI Wireframes & Database Design
+
+Sprint 2 – Access & Authentication       User Registration, Login, Profile Management & Logout
+
+Sprint 3 – Core Transactions             Income/Expense CRUD, Categories, Search, Filtering & Validation
+
+Sprint 4 – Receipts & Contacts           Receipt Uploading/Linking, Customer Records & Supplier Records
+
+Sprint 5 – Dashboard & Reports           Financial Dashboard, Summaries, Charts & Date-Range Reports
+
+Sprint 6 – Closure & Delivery            Integration Testing, Bug Fixing, Documentation & Final Demonstration
