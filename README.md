@@ -67,4 +67,27 @@ Project Duration: September 9 – December 1, 2026
 
 <img width="698" height="100" alt="image" src="https://github.com/user-attachments/assets/6607cc03-ce4d-4bd0-b1d6-64a72bb2b9c8" />
 
+##Project Success Criteria
+
+The proposed project plan targets the following:
+
+A fully integrated BookEase web application prototype.
+
+Functional authentication verified with valid and invalid login test cases and zero unresolved critical defects.
+
+Accurate processing and retrieval of at least 20 sample income and expense transactions with zero critical data-validation defects.
+
+Dashboard and report totals for income, expenses, and net income matching underlying sample transaction records.
+
+Completion of required user/system documentation and a successful end-to-end prototype demonstration.
+
+##Project Documentation
+
+The following documents serve as the foundation for BookEase's project planning and management activities.
+
+<img width="1180" height="139" alt="image" src="https://github.com/user-attachments/assets/db6b42dd-c125-42f9-b5d2-34724548bce9" />
+
+
+
+
 
