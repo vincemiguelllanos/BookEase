@@ -57,19 +57,9 @@ GitHub Projects serves as the team's platform for organizing the product backlog
 
 The product backlog is organized into core system modules and delivery workstreams across the six sprints.
 
-Category                                 Description
 
-Sprint 1 – Initiation & Design           Project Charter, Scope, Risk Identification, UI Wireframes & Database Design
+<img width="712" height="141" alt="image" src="https://github.com/user-attachments/assets/392fd6f3-2697-4b6f-aeb1-bb611d5f5b6b" />
 
-Sprint 2 – Access & Authentication       User Registration, Login, Profile Management & Logout
-
-Sprint 3 – Core Transactions             Income/Expense CRUD, Categories, Search, Filtering & Validation
-
-Sprint 4 – Receipts & Contacts           Receipt Uploading/Linking, Customer Records & Supplier Records
-
-Sprint 5 – Dashboard & Reports           Financial Dashboard, Summaries, Charts & Date-Range Reports
-
-Sprint 6 – Closure & Delivery            Integration Testing, Bug Fixing, Documentation & Final Demonstration
 
 ## Project Timeline
 
