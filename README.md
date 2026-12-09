@@ -70,3 +70,14 @@ Sprint 4 – Receipts & Contacts           Receipt Uploading/Linking, Customer R
 Sprint 5 – Dashboard & Reports           Financial Dashboard, Summaries, Charts & Date-Range Reports
 
 Sprint 6 – Closure & Delivery            Integration Testing, Bug Fixing, Documentation & Final Demonstration
+
+## Project Timeline
+
+Project Duration: September 9 – December 1, 2026
+
+Phase	Planned Schedule
+Phase 1: Planning, Design & Authentication Setup (Sprints 1–2)	September 9 – October 6, 2026
+Phase 2: Core Bookkeeping Modules, Receipts & Dashboard (Sprints 3–5)	October 7 – November 17, 2026
+Phase 3: Integration Testing, Documentation & Final Delivery (Sprint 6)	November 18 – December 1, 2026
+<img width="333" height="661" alt="image" src="https://github.com/user-attachments/assets/b0dd580f-cc69-47b9-a07d-09b121592107" />
+
