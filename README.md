@@ -27,16 +27,28 @@ Complete all required project documentation and deliverables before the end of t
 
 Account & Security
 -User registration, login, profile management, and logout
+
 -Input validation and basic user access control
+
 -Basic activity logging for important user actions
 
 Transaction & Record Management
 -Add, edit, and delete income and expense records
+
 -Transaction categorization, search, and filtering
+
 -Receipt uploading and linking to specific transactions
+
 -Basic customer and supplier record directories
 
 Analytics & Reporting
 -Central dashboard displaying total income, total expenses, and net income
+
 -Financial summaries, charts, and date-range transaction reports
+
+## Project Management Methodology
+The team adopts the Agile methodology using the Scrum framework. The project plan is organized into six two-week sprints, with defined user stories, features, deliverables, and acceptance criteria.
+GitHub Projects serves as the team's platform for organizing the product backlog, planning sprints, assigning responsibilities, and monitoring project activities.
+
+
 
