@@ -87,6 +87,29 @@ The following documents serve as the foundation for BookEase's project planning 
 
 <img width="1180" height="139" alt="image" src="https://github.com/user-attachments/assets/db6b42dd-c125-42f9-b5d2-34724548bce9" />
 
+## Agile Project Management
+
+The team utilizes GitHub Projects to organize the product backlog, plan sprint activities, assign responsibilities, and monitor planned project deliverables.
+
+Kanban Project Board
+
+The team utilizes GitHub Projects with the Kanban method to organize the product backlog, manage planning deliverables, and monitor project progress.
+
+The board follows five workflow stages: Backlog, Ready, In Progress, In Review, and Done.
+
+Project Team & Stakeholders
+
+Project Sponsor: Mr. Joemarie C. Amparo (Instructor)
+
+Product Owner: Reusora, Lance Angelo V.
+
+Business Analyst: Diaquino, Dan Emanuel T.
+
+Scrum Master: Llanos, Vince Miguel A.
+
+## Project Status
+BookEase is an academic project developed for the IT317 Project Management course at Cebu Institute of Technology – University. This repository focuses on project planning, Agile project management practices, and delivering a working basic bookkeeping web prototype within the semester schedule.
+
 
 
 
